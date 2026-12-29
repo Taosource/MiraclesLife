@@ -1,5 +1,9 @@
 venv/
+.venv/
 /.vs
 /.vscode
 /.idea
+__pycache__/
 *.pyc
+*.pyo
+.pytest_cache/
